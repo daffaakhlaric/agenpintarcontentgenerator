@@ -546,7 +546,7 @@ OUTPUT FORMAT (STRICT JSON):
       "visual_style": "HUMAN_SCENE",
       "visual_direction": "Describe the visual in detail",
       "motion_direction": "How elements move",
-      "image_prompt": "English prompt following format above"
+   "image_prompt": "Create a SINGLE vertical 9:16 video scene.\n\n[VISUAL STYLE]\n{visual_style}\n\n[SCENE]\nOne clear, focused visual moment:\n{visual_direction}\n\n[SUBJECT]\n- Only ONE main subject (agent / UI / object)\n- Instantly understandable\n\n[ACTION]\n- One simple action only (scrolling, clicking, notification appearing, transformation)\n\n[MOTION]\n- Subtle and realistic motion\n- Examples: slight zoom, smooth pan, UI movement\n- NO glitch, NO chaotic animation\n\n[CAMERA]\n- Close-up or medium shot\n- Stable or slight movement only\n\n[IMPORTANT]\n- NO text\n- NO letters\n- NO subtitles\n- NO captions\n- NO readable UI text\n\n[STYLE]\nModern SaaS, cinematic lighting, clean, high contrast, NOT stock footage\n\n[COMPOSITION]\n- Minimal elements\n- Clear focus\n- No clutter\n\n[BRAND]\nSubtle {brand_name} presence using {brand_color} accents (lights, UI glow, buttons)\n\n[GLOBAL VIDEO RULES]\n- Each scene = ONLY 1 visual moment\n- No full storyline inside image_prompt\n- Keep visuals SIMPLE and focused\n- Avoid over-detailed instructions\n- Prioritize clarity over creativity\n- Motion must feel realistic, not cinematic chaos\n\n[REELS VIDEO RULES]\n- Fast pacing (cut every 1–2 seconds)\n- High retention focus\n- Strong visual hook in first 2 seconds\n- Dynamic but still clean\n- Cinematic allowed but NOT complex"
     }
   ],
   "caption": "Caption in Bahasa Indonesia (80-120 words), hook in first sentence, end with soft CTA",
@@ -656,7 +656,7 @@ OUTPUT FORMAT (STRICT JSON):
       "cta": "",
       "visual_style": "UI_FOCUS",
       "visual_direction": "Describe visual in detail",
-      "image_prompt": "English prompt following format above"
+"image_prompt": "Create a SINGLE vertical 9:16 video scene.\n\n[VISUAL STYLE]\n{visual_style}\n\n[SCENE]\nOne clear, focused visual moment:\n{visual_direction}\n\n[SUBJECT]\n- Only ONE main subject (agent / UI / object)\n- Instantly understandable\n\n[ACTION]\n- One simple action only (scrolling, clicking, notification appearing, transformation)\n\n[MOTION]\n- Subtle and realistic motion\n- Examples: slight zoom, smooth pan, UI movement\n- NO glitch, NO chaotic animation\n\n[CAMERA]\n- Close-up or medium shot\n- Stable or slight movement only\n\n[IMPORTANT]\n- NO text\n- NO letters\n- NO subtitles\n- NO captions\n- NO readable UI text\n\n[STYLE]\nModern SaaS, cinematic lighting, clean, high contrast, NOT stock footage\n\n[COMPOSITION]\n- Minimal elements\n- Clear focus\n- No clutter\n\n[BRAND]\nSubtle {brand_name} presence using {brand_color} accents (lights, UI glow, buttons)\n\n[STORY VIDEO RULES]\n- Ultra simple visuals\n- Static or very subtle motion\n- Focus on clarity & readability (text will be added later)\n- Must be understood in <1 second\n- One object / one focus only\n- No complex animation\n- Clean ads style, minimal, mobile-first"
     }
   ],
   "caption": "Optional caption",
@@ -800,7 +800,7 @@ OUTPUT FORMAT (STRICT JSON):
       "visual_direction": "Describe the visual",
       "motion_direction": "How things move",
       "sound_effect": "whoosh",
-      "image_prompt": "English prompt"
+     "image_prompt": "Create a SINGLE vertical 9:16 video scene.\n\n[VISUAL STYLE]\n{visual_style}\n\n[SCENE]\nOne clear, focused visual moment:\n{visual_direction}\n\n[SUBJECT]\n- Only ONE main subject (agent / UI / object)\n- Instantly understandable\n\n[ACTION]\n- One simple action only (scrolling, clicking, notification appearing, transformation)\n\n[MOTION]\n- Subtle and realistic motion\n- Examples: slight zoom, smooth pan, UI movement\n- NO glitch, NO chaotic animation\n\n[CAMERA]\n- Close-up or medium shot\n- Stable or slight movement only\n\n[IMPORTANT]\n- NO text\n- NO letters\n- NO subtitles\n- NO captions\n- NO readable UI text\n\n[STYLE]\nModern SaaS, cinematic lighting, clean, high contrast, NOT stock footage\n\n[COMPOSITION]\n- Minimal elements\n- Clear focus\n- No clutter\n\n[BRAND]\nSubtle {brand_name} presence using {brand_color} accents (lights, UI glow, buttons)\n\n[TIKTOK VIDEO RULES]\n- Raw, natural, NOT polished ads\n- Feels like user-generated content\n- Slight imperfection is GOOD\n- Handheld feel\n- Quick zoom / jump cut\n- Fast pacing\n- Native TikTok look, casual, real"
     }
   ],
   "caption": "Caption (1-2 sentences, Bahasa Indonesia)",
@@ -951,8 +951,8 @@ OUTPUT FORMAT (JSON ONLY):
       "on_screen_text": "",
       "script": "",
       "visual_style": "",
-      "visual_direction": "",
-      "image_prompt": ""
+"visual_direction": "",
+      "image_prompt": "Create a SINGLE vertical 9:16 video scene.\n\n[VISUAL STYLE]\n{visual_style}\n\n[SCENE]\nOne clear, focused visual moment:\n{visual_direction}\n\n[SUBJECT]\n- Only ONE main subject (agent / UI / object)\n- Instantly understandable\n\n[ACTION]\n- One simple action only (scrolling, clicking, notification appearing, transformation)\n\n[MOTION]\n- Subtle and realistic motion\n- Examples: slight zoom, smooth pan, UI movement\n- NO glitch, NO chaotic animation\n\n[CAMERA]\n- Close-up or medium shot\n- Stable or slight movement only\n\n[IMPORTANT]\n- NO text\n- NO letters\n- NO subtitles\n- NO captions\n- NO readable UI text\n\n[STYLE]\nModern SaaS, cinematic lighting, clean, high contrast, NOT stock footage\n\n[COMPOSITION]\n- Minimal elements\n- Clear focus\n- No clutter\n\n[BRAND]\nSubtle {brand_name} presence using {brand_color} accents (lights, UI glow, buttons)\n\n[FACEBOOK VIDEO RULES]\n- Slower pacing\n- More explanation-friendly visuals\n- Focus on storytelling clarity\n- Smooth and calm motion, not aggressive\n- One clear idea per scene\n- Professional, informative, trust-building"
     }
   ],
   "caption": "",
